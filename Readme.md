@@ -97,5 +97,5 @@ java -cp "bin;lib/*" StudentManagementSystem
 ## Contributing
 
 Feel free to contribute via pull requests or report issues.
-
+  
 ---
